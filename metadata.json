@@ -1,0 +1,6 @@
+{
+  "name": "Primordial BRBGW Planet Engine",
+  "description": "1,000,000 km spherical 3D planetary rendering and 32x32x32 voxel-streaming engine with 36,000 px/km² virtual resolution, 64-bit RTE precision, and 5-band BRBGW realm classification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
