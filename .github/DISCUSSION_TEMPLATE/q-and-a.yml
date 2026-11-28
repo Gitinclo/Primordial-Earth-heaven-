@@ -1,0 +1,22 @@
+title: "[Q&A] "
+labels:
+  - question
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ask technical or lore questions about the Primordial BRBGW Planet Engine. Check `FAQ.md`, `LOCAL_DEVELOPMENT.md`, and `DOCUMENTATION_INDEX.md` first!
+  - type: textarea
+    id: question
+    attributes:
+      label: Your Question
+      description: Include relevant file paths, altitude/LOD context, or error messages.
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What Have You Checked So Far?
+      description: Mention docs or commands you have already tried.
+    validations:
+      required: false

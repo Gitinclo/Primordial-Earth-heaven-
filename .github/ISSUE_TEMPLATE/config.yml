@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability Disclosure
+    url: https://github.com/Gitinclo/Voxel-Realms-RPG-Open-World-MMORPG-Castle-Warfare/security/advisories/new
+    about: Privately report security vulnerabilities (do not open public issues for exploits).
+  - name: Architecture & Engineering Discussions
+    url: https://github.com/Gitinclo/Voxel-Realms-RPG-Open-World-MMORPG-Castle-Warfare/discussions
+    about: Ask questions, share RFC ideas, or discuss Primordial BRBGW cosmology and Castle Warfare design.
+  - name: Master Documentation Index
+    url: https://github.com/Gitinclo/Voxel-Realms-RPG-Open-World-MMORPG-Castle-Warfare/blob/main/DOCUMENTATION_INDEX.md
+    about: Browse architecture specs, ADRs, RFCs, SRE runbooks, and worldbuilding documentation.

@@ -1,0 +1,34 @@
+# Code Owners — Primordial BRBGW Planet Engine
+# Each line maps repository paths to responsible maintainers / teams.
+
+# Default fallback owner
+* @Gitinclo
+
+# Core 64-bit math, Cube-Sphere projection & constants
+/src/core/ @Gitinclo
+/BRBGW_SPECIFICATION.md @Gitinclo
+
+# Terrain Quadtree LOD & Web Worker tile synthesis
+/src/terrain/ @Gitinclo
+/docs/engine/QUADTREE_LOD_SPEC.md @Gitinclo
+/docs/engine/WEB_WORKER_PROTOCOL.md @Gitinclo
+
+# WebGL2 Shaders & Rayleigh/Mie Atmosphere
+/src/rendering/ @Gitinclo
+/SHADERS.md @Gitinclo
+
+# Voxel 32x32x32 TBN streaming & Castle Warfare
+/src/voxel/ @Gitinclo
+/VOXEL_ENGINE_SPEC.md @Gitinclo
+/docs/gameplay/ @Gitinclo
+
+# UI Viewport & HUD
+/src/components/ @Gitinclo
+/UI_HUD_SPECIFICATION.md @Gitinclo
+
+# Security, Governance, CI/CD & Architecture Decisions
+/.github/ @Gitinclo
+/docs/adr/ @Gitinclo
+/docs/rfcs/ @Gitinclo
+/SECURITY.md @Gitinclo
+/THREAT_MODEL.md @Gitinclo

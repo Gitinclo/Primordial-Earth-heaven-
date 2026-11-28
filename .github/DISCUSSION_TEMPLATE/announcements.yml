@@ -1,0 +1,22 @@
+title: "[Announcement] "
+labels:
+  - announcement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share release milestones, planetary engine upgrades, Castle Warfare seasonal schedules, or governance updates.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Announcement Summary
+      description: Concise overview of what is changing and when.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact & Action Required
+      description: Note any migration steps, seed/schema changes, or upcoming siege windows.
+    validations:
+      required: false

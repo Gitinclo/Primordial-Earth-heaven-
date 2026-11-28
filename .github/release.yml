@@ -1,0 +1,37 @@
+changelog:
+  exclude:
+    labels:
+      - ignore-for-release
+      - duplicate
+      - invalid
+    authors:
+      - dependabot
+  categories:
+    - title: "Breaking Changes"
+      labels:
+        - breaking-change
+    - title: "Planetary Engine & Rendering (BRBGW / LOD / Voxels)"
+      labels:
+        - engine
+        - rendering
+        - voxel
+        - terrain
+    - title: "Gameplay, Castle Warfare & Cosmology"
+      labels:
+        - gameplay
+        - lore
+        - balance
+    - title: "Bug Fixes & Precision Stability"
+      labels:
+        - bug
+        - hotfix
+    - title: "Security & Operations"
+      labels:
+        - security
+        - sre
+    - title: "Documentation & Governance"
+      labels:
+        - documentation
+    - title: "Other Changes"
+      labels:
+        - "*"

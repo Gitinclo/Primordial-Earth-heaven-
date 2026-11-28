@@ -1,0 +1,38 @@
+name: Docs Verification & Deploy
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**/*.md"
+      - "docs/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Verify internal Markdown links in README.md and DOCUMENTATION_INDEX.md
+        run: |
+          node -e '
+          const fs = require("fs");
+          for (const doc of ["README.md", "DOCUMENTATION_INDEX.md"]) {
+            const txt = fs.readFileSync(doc, "utf8");
+            const links = [...txt.matchAll(/\]\(([^)]+)\)/g)].map(m => decodeURIComponent(m[1]));
+            const broken = links.filter(l => !l.startsWith("http") && !fs.existsSync(l));
+            if (broken.length) {
+              console.error("Broken links in " + doc + ":", broken);
+              process.exit(1);
+            }
+          }
+          console.log("All documentation links verified.");
+          '

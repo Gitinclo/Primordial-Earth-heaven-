@@ -1,0 +1,30 @@
+name: Nightly Build & Determinism Sweep
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+jobs:
+  nightly:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Type-check & unit invariant sweep
+        run: |
+          npm run lint
+          npx --yes tsx --test src/core/planetMath.test.ts
+
+      - name: Clean production build
+        run: |
+          npm run clean
+          npm run build

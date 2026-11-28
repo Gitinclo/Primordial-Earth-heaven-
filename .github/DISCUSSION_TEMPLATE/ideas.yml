@@ -1,0 +1,28 @@
+title: "[Idea] "
+labels:
+  - idea
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Propose new planetary rendering techniques, BRBGW biome features, Castle Warfare mechanics, or cultivation systems before drafting a formal RFC (`docs/rfcs/TEMPLATE.md`).
+  - type: dropdown
+    id: domain
+    attributes:
+      label: Domain
+      options:
+        - Planetary Engine & Quadtree LOD
+        - WebGL2 / WebGPU Shaders & Atmosphere
+        - Voxel Streaming & Castle Warfare
+        - Cultivation, Cosmology & Lore
+        - Multiplayer & Economy
+        - Tooling & Documentation
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal & Motivation
+      description: Explain the problem, your proposed design, and how it preserves our 64-bit RTE and 36,000 px/km² invariants.
+    validations:
+      required: true
