@@ -19,8 +19,10 @@ A web-native 3D spherical planetary rendering and voxel-streaming engine operati
 ├── tsconfig.json                      # TypeScript compiler configuration (ES2022 + WebWorker)
 ├── vite.config.ts                     # Vite 8 bundler + ES module Web Worker configuration
 ├── docs/
-│   ├── adr/                           # Architecture Decision Records (0001 + TEMPLATE)
-│   └── rfcs/                          # Request for Comments template
+│   ├── adr/                           # Architecture Decision Records (0001–0006 + TEMPLATE)
+│   ├── engine/                        # Core math, quadtree LOD, shaders, voxels & budgets
+│   ├── gameplay/                      # Castle Warfare, ShadowRealm, Atlas, Bosses & Transit
+│   └── rfcs/                          # Technical RFCs (0001–0004 + TEMPLATE)
 ├── .github/
 │   ├── CODE_OF_CONDUCT_ENFORCEMENT.md # Enforcement ladder & appeal process
 │   ├── ISSUE_TEMPLATE/                # Bug, feature, balance, lore, incident & release forms
@@ -108,6 +110,7 @@ npm run preview
 
 ## Documentation Index
 
+- **Master Index & Core Specs:** [DOCUMENTATION_INDEX.md](DOCUMENTATION_INDEX.md), [BRBGW_SPECIFICATION.md](BRBGW_SPECIFICATION.md), [VOXEL_ENGINE_SPEC.md](VOXEL_ENGINE_SPEC.md), [SHADERS.md](SHADERS.md), [MULTIPLAYER_ARCHITECTURE.md](MULTIPLAYER_ARCHITECTURE.md), [UI_HUD_SPECIFICATION.md](UI_HUD_SPECIFICATION.md)
 - **Architecture & Engineering:** [ARCHITECTURE.md](ARCHITECTURE.md), [SYSTEM_DESIGN.md](SYSTEM_DESIGN.md), [LOCAL_DEVELOPMENT.md](LOCAL_DEVELOPMENT.md), [MEMORY_MANAGEMENT.md](MEMORY_MANAGEMENT.md), [CACHING_STRATEGY.md](CACHING_STRATEGY.md), [CONCURRENCY_MODEL.md](CONCURRENCY_MODEL.md)
 - **Cosmology & Lore:** [COSMOLOGY.md](COSMOLOGY.md), [WORLD_GEOGRAPHY.md](WORLD_GEOGRAPHY.md), [REALMS_AND_TIERS.md](REALMS_AND_TIERS.md), [Four-Path Cultivation.md](Four-Path%20Cultivation.md), [LORE.md](LORE.md)
 - **Security & Compliance:** [SECURITY.md](SECURITY.md), [THREAT_MODEL.md](THREAT_MODEL.md), [ZERO_TRUST_POLICY.md](ZERO_TRUST_POLICY.md), [PRIVACY.md](PRIVACY.md), [LICENSE.md](LICENSE.md)
